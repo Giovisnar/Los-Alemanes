@@ -27,3 +27,6 @@ UE 5.8
 2. Conectar el Meta Quest 3 en modo Link o compilar la aplicación para Android (Quest).
 3. Abrir el mapa principal ubicado en `Content/XRFramework/Levels/L_XRTemplate.umap`.
 4. Ejecutar en **VR Preview** o compilar directo al visor.
+
+## GDD enlace
+https://pointy-guan-f6d.notion.site/GDD-Monster-Regelwerk-VR-Terror-4df6615f9b584bceb7dd2da494e7fe0c
